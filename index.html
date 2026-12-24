@@ -979,7 +979,7 @@
       margin-top: 22px;
       text-align: center;
     }
-    .paw__center--success { margin-top: 26px; }
+    .paw__center--success { margin-top: 0; }
     #paw-form-view .paw__center { margin-top: 0; }
     .paw__stage {
       position: relative;
@@ -1281,6 +1281,7 @@
       box-shadow: 0 10px 24px rgba(92, 156, 0, .16);
     }
     .success__badge .icon { font-size: 32px; }
+    .paw__success .success__badge { margin-top: 20px; }
     .paw__success h2 { margin-top: 16px; font-size: clamp(28px, 3.4vw, 42px); }
     .paw__success-text {
       max-width: 540px;
@@ -1455,6 +1456,7 @@
       .paw__intro h2 { font-size: clamp(26px, 7vw, 34px); }
       .paw__intro-text { font-size: 14.5px; line-height: 1.58; }
       .paw__center { margin-top: 18px; }
+      .paw__center--success { margin-top: 0; }
       .paw__portrait { border-width: 5px; }
       .paw__name { font-size: 24px; }
       .paw__hint { font-size: 14.5px; }
@@ -3729,7 +3731,7 @@
   <header class="site-header">
     <div class="topbar">
       <div class="container">
-        <p class="topbar__text">Подари дом под ёлку · Омск · до 31 декабря</p>
+        <p class="topbar__text">Подари дом под ёлку · Омск</p>
       </div>
     </div>
     <div class="header-bar">
@@ -4405,9 +4407,6 @@
 
             <div class="paw__success" id="paw-success" role="group" aria-labelledby="success-title" tabindex="-1" hidden>
               <div class="paw__confetti" id="paw-confetti" aria-hidden="true"></div>
-              <span class="success__badge" aria-hidden="true"><svg class="icon"><use href="#i-paw"/></svg></span>
-              <h2 id="success-title">Спасибо! Заявка у приюта</h2>
-              <p class="paw__success-text">Мы свяжемся с вами, договоримся о встрече и всё расскажем про выбранного хвостика.</p>
 
               <div class="paw__center paw__center--success" data-center="success">
                 <div class="paw__stage">
@@ -4447,6 +4446,10 @@
                   </div>
                 </div>
               </div>
+
+              <span class="success__badge" aria-hidden="true"><svg class="icon"><use href="#i-paw"/></svg></span>
+              <h2 id="success-title">Спасибо! Заявка у приюта</h2>
+              <p class="paw__success-text">Мы свяжемся с вами, договоримся о встрече и всё расскажем про выбранного хвостика.</p>
             </div>
           </div>
 
