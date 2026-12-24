@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Подари дом под ёлку — Омские Хвостики</title>
-  <meta name="description" content="Подари дом под ёлку вместе с приютом «Омские Хвостики» в Омске: Мю, Кара, Незабудка и Джозефина ищут дом. Оставьте заявку на знакомство — это бесплатно.">
+  <meta name="description" content="Подари дом под ёлку вместе с приютом «Омские Хвостики» в Омске: Мю, Кара, Незабудка и Джозефина ищут дом. С 24 декабря по 7 января — фирменный ошейник с адресником в подарок за дом.">
   <link rel="icon" type="image/png" href="assets/img/logo.png">
   <link rel="stylesheet" href="assets/fonts/fonts.css">
   <style>
@@ -613,12 +613,50 @@
       gap: 12px;
       margin-top: 28px;
     }
+    .hero__promo {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      width: fit-content;
+      max-width: min(680px, 100%);
+      margin: 24px auto 0;
+      padding: 10px 20px 10px 11px;
+      border: 1px solid transparent;
+      border-radius: 22px;
+      background:
+        linear-gradient(135deg, rgba(255, 255, 255, .97) 0%, rgba(255, 248, 241, .97) 56%, rgba(244, 250, 236, .97) 100%) padding-box,
+        linear-gradient(120deg, #FFB27C 0%, #FF5D00 32%, #7CB342 68%, #5C9C00 100%) border-box;
+      color: #33464D;
+      font-size: 15px;
+      line-height: 1.5;
+      text-align: left;
+      box-shadow: 0 12px 28px rgba(39, 74, 83, .09), 0 3px 8px rgba(184, 64, 0, .06);
+    }
+    .hero__promo-icon {
+      display: grid;
+      place-items: center;
+      flex: none;
+      width: 38px;
+      height: 38px;
+      border-radius: 13px;
+      background: linear-gradient(135deg, #FFF1E7 0%, #FFE3D0 100%);
+      color: var(--orange-text);
+      box-shadow: inset 0 0 0 1px rgba(255, 93, 0, .12);
+    }
+    .hero__promo-icon .icon { font-size: 21px; }
+    .hero__promo-text { min-width: 0; text-wrap: pretty; }
+    .hero__promo-text strong {
+      color: var(--orange-dark);
+      font-family: var(--font-head);
+      font-weight: 700;
+      letter-spacing: -.005em;
+    }
     .hero__place {
       display: inline-flex;
       align-items: flex-start;
       justify-content: center;
       gap: 8px;
-      margin-top: 24px;
+      margin-top: 18px;
       color: #43565D;
       font-size: 13.5px;
       line-height: 1.5;
@@ -1297,6 +1335,36 @@
       line-height: 1.25;
       color: var(--ink);
     }
+    .paw__success-promo {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      max-width: 100%;
+      margin: 16px auto 0;
+      padding: 8px 17px 8px 8px;
+      border: 1px solid transparent;
+      border-radius: 20px;
+      background:
+        linear-gradient(135deg, #FFFFFF 0%, #FFF9F3 55%, #F4FAEC 100%) padding-box,
+        linear-gradient(120deg, rgba(255, 93, 0, .55) 0%, rgba(124, 179, 66, .65) 100%) border-box;
+      color: #33464D;
+      font-size: 13.5px;
+      line-height: 1.48;
+      text-align: left;
+      box-shadow: 0 8px 20px rgba(39, 74, 83, .07);
+    }
+    .paw__success-promo-icon {
+      display: grid;
+      place-items: center;
+      flex: none;
+      width: 30px;
+      height: 30px;
+      border-radius: 50%;
+      background: #FFF1E7;
+      color: var(--orange-text);
+    }
+    .paw__success-promo-icon .icon { font-size: 17px; }
+    .paw__success-promo-text { min-width: 0; overflow-wrap: break-word; text-wrap: balance; }
     .paw__center--success .paw__hint { font-size: 17px; }
 
     /* ===== Footer ===== */
@@ -1429,7 +1497,17 @@
       .hero__lead { margin-top: 16px; font-size: 15.5px; line-height: 1.62; }
       .hero__actions { margin-top: 22px; gap: 10px; }
       .hero__actions .btn { width: 100%; max-width: 360px; }
-      .hero__place { margin-top: 20px; font-size: 12.5px; }
+      .hero__promo {
+        gap: 10px;
+        margin-top: 20px;
+        padding: 9px 14px 9px 9px;
+        border-radius: 20px;
+        font-size: 14px;
+        line-height: 1.5;
+      }
+      .hero__promo-icon { width: 34px; height: 34px; border-radius: 11px; }
+      .hero__promo-icon .icon { font-size: 19px; }
+      .hero__place { margin-top: 16px; font-size: 12.5px; }
       .hero__wave { height: 44px; }
 
       .paw-step { width: 22px; height: 22px; }
@@ -1469,6 +1547,7 @@
       .check { font-size: 13.5px; }
       .paw__success h2 { font-size: clamp(26px, 7vw, 34px); }
       .paw__success-caption { font-size: 19px; }
+      .paw__success-promo { gap: 8px; margin-top: 14px; padding: 8px 14px 8px 8px; font-size: 12.5px; }
       .paw__center--success .paw__hint { font-size: 16px; }
 
       .footer { padding-top: 40px; padding-bottom: 96px; }
@@ -1486,6 +1565,9 @@
       .ornament__glass { width: 54px; }
       .hero h1 { font-size: 40px; }
       .hero__lead { font-size: 14.5px; }
+      .hero__promo { gap: 9px; padding: 8px 12px 8px 8px; border-radius: 18px; font-size: 13.5px; }
+      .hero__promo-icon { width: 30px; height: 30px; border-radius: 10px; }
+      .hero__promo-icon .icon { font-size: 17px; }
       .hero__place { font-size: 12px; }
       .paw__toes { gap: 9px; }
       .toe__face { width: 62px; height: 62px; }
@@ -1498,6 +1580,7 @@
     }
 
     @media (max-width: 350px) {
+      .topbar__text { padding: 6px 8px; font-size: 10.5px; letter-spacing: 0; }
       .header-bar__inner { gap: 6px; }
       .logo img { height: 31px; }
       .btn--header { padding: 9px 10px; }
@@ -2300,6 +2383,242 @@
     .ahow__count--pop { animation: none !important; }
     .ahow__card:hover { transform: none; }
     .ahow__cb:active { transform: none; }
+  }
+</style>
+
+<style data-block="promo">
+  /* ===== «Новогодняя акция» (apromo) ===== */
+  .apromo,
+  .apromo *,
+  .apromo *::before,
+  .apromo *::after { box-sizing: border-box; }
+
+  .apromo {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    background: #F3FAFF;
+    color: #1F2A2E;
+    font-family: 'Open Sans', Arial, sans-serif;
+    font-size: 16px;
+    line-height: 1.55;
+    -webkit-font-smoothing: antialiased;
+  }
+  .apromo::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+    pointer-events: none;
+    background:
+      radial-gradient(ellipse 38% 38% at 5% 34%, rgba(227, 241, 210, .62) 0%, rgba(227, 241, 210, 0) 72%),
+      radial-gradient(ellipse 38% 46% at 95% 62%, rgba(255, 241, 231, .86) 0%, rgba(255, 241, 231, 0) 72%);
+  }
+  .apromo::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 0;
+    height: 112px;
+    pointer-events: none;
+    background: linear-gradient(180deg, rgba(247, 251, 253, 0) 0%, #F7FBFD 100%);
+  }
+  .apromo :where(h2, h3, p, ul, li) { margin: 0; padding: 0; }
+  .apromo :where(ul) { list-style: none; }
+
+  .apromo__wrap {
+    position: relative;
+    z-index: 1;
+    width: 100%;
+    max-width: 1350px;
+    margin: 0 auto;
+    padding: 8px 64px 76px;
+  }
+
+  .apromo__head {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+  .apromo__eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    padding: 6px 14px;
+    border-radius: 999px;
+    background: #F0F8E7;
+    color: #3F6B00;
+    font-family: 'Open Sans', Arial, sans-serif;
+    font-size: 12.5px;
+    font-weight: 700;
+    line-height: 1.3;
+    letter-spacing: .045em;
+    text-transform: uppercase;
+  }
+  .apromo__eyebrow-paw {
+    display: block;
+    flex: none;
+    width: 15px;
+    height: 15px;
+    color: #5C9C00;
+    transform: rotate(-12deg);
+  }
+  .apromo__title {
+    margin-top: 14px;
+    font-family: 'Rubik', Arial, sans-serif;
+    font-weight: 800;
+    font-size: clamp(30px, 3.4vw, 46px);
+    line-height: 1.08;
+    letter-spacing: -.025em;
+    text-transform: none;
+    color: #1F2A2E;
+    text-wrap: balance;
+  }
+  .apromo__title-accent { color: #E64A00; }
+  .apromo__squiggle {
+    display: block;
+    width: 128px;
+    height: 12px;
+    margin-top: 14px;
+  }
+  .apromo__lead {
+    max-width: 760px;
+    margin: 16px auto 0;
+    color: #455A61;
+    font-size: 17px;
+    line-height: 1.62;
+    text-wrap: pretty;
+  }
+  .apromo__lead strong { color: #B84000; font-weight: 700; }
+
+  .apromo__cards {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+    margin-top: 36px;
+  }
+  .apromo__item {
+    display: flex;
+    min-width: 0;
+  }
+  .apromo__card {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    padding: 26px 28px 28px;
+    background: #FFFFFF;
+    border: 1px solid rgba(31, 42, 46, .05);
+    border-radius: 24px;
+    box-shadow: 0 14px 34px rgba(39, 74, 83, .08), 0 2px 6px rgba(39, 74, 83, .04);
+    transition: transform .22s ease, box-shadow .22s ease, border-color .22s ease;
+  }
+  @media (hover: hover) {
+    .apromo__card:hover {
+      transform: translateY(-5px);
+      border-color: rgba(124, 179, 66, .28);
+      box-shadow: 0 24px 46px rgba(39, 74, 83, .13), 0 4px 10px rgba(39, 74, 83, .05);
+    }
+  }
+  .apromo__card-top {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 12px;
+  }
+  .apromo__badge {
+    display: grid;
+    place-items: center;
+    flex: none;
+    width: 54px;
+    height: 54px;
+    border-radius: 17px;
+  }
+  .apromo__badge svg { display: block; width: 27px; height: 27px; }
+  .apromo__badge--orange { background: #FFF1E7; color: #E64A00; }
+  .apromo__badge--green { background: #F0F8E7; color: #4E8500; }
+  .apromo__num {
+    font-family: 'Rubik', Arial, sans-serif;
+    font-weight: 800;
+    font-size: 15px;
+    line-height: 1.2;
+    letter-spacing: .06em;
+    font-variant-numeric: tabular-nums;
+  }
+  .apromo__num--orange { color: #B84000; }
+  .apromo__num--green { color: #3F6B00; }
+  .apromo__card-title {
+    margin-top: 18px;
+    font-family: 'Rubik', Arial, sans-serif;
+    font-weight: 800;
+    font-size: 23px;
+    line-height: 1.2;
+    letter-spacing: -.02em;
+    text-transform: none;
+    color: #1F2A2E;
+  }
+  .apromo__card-text {
+    margin-top: 9px;
+    color: #4E5F66;
+    font-size: 15.5px;
+    line-height: 1.62;
+  }
+  .apromo__note {
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+    width: fit-content;
+    max-width: 760px;
+    margin: 24px auto 0;
+    padding: 9px 16px 9px 13px;
+    border: 1px solid rgba(31, 42, 46, .05);
+    border-radius: 14px;
+    background: rgba(255, 255, 255, .66);
+    color: #52666D;
+    font-size: 13px;
+    line-height: 1.55;
+    text-align: left;
+  }
+  .apromo__note-icon {
+    display: block;
+    flex: none;
+    width: 14px;
+    height: 14px;
+    margin-top: 3px;
+    color: #5C9C00;
+  }
+  .apromo__note span { min-width: 0; }
+
+  @media (max-width: 980px) {
+    .apromo__wrap { padding: 4px 20px 52px; }
+    .apromo__lead { margin-top: 14px; font-size: 16px; line-height: 1.6; }
+    .apromo__cards {
+      grid-template-columns: minmax(0, 1fr);
+      gap: 16px;
+      max-width: 620px;
+      margin: 28px auto 0;
+    }
+    .apromo__card { padding: 24px 22px 26px; }
+    .apromo__badge { width: 48px; height: 48px; border-radius: 15px; }
+    .apromo__badge svg { width: 24px; height: 24px; }
+    .apromo__card-title { margin-top: 16px; font-size: 22px; }
+    .apromo__note { margin-top: 20px; }
+  }
+
+  @media (max-width: 640px) {
+    .apromo__wrap { padding: 2px 20px 48px; }
+    .apromo__eyebrow { padding: 6px 12px; font-size: 11.5px; letter-spacing: .05em; }
+    .apromo__title { margin-top: 12px; }
+    .apromo__squiggle { width: 112px; height: 11px; margin-top: 12px; }
+    .apromo__lead { font-size: 15.5px; }
+    .apromo__note { padding: 9px 13px 9px 11px; font-size: 12.5px; }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .apromo__card { transition: none !important; }
+    .apromo__card:hover { transform: none; }
   }
 </style>
 
@@ -3725,13 +4044,28 @@
       <symbol id="i-arrow-down" viewBox="0 0 24 24">
         <path d="M12 4.5v15M5.5 13l6.5 6.5 6.5-6.5" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
       </symbol>
+      <symbol id="i-gift" viewBox="0 0 24 24">
+        <rect x="3.5" y="8.4" width="17" height="4.4" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.9"/>
+        <path d="M5.3 12.8v6.1a2.6 2.6 0 0 0 2.6 2.6h8.2a2.6 2.6 0 0 0 2.6-2.6v-6.1" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M12 8.5v13" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/>
+        <path d="M12 8.4c-1.7 0-4.3-.5-4.3-2.5 0-2.6 3.5-2.2 4.3.2.8-2.4 4.3-2.8 4.3-.2 0 2-2.6 2.5-4.3 2.5Z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/>
+      </symbol>
+      <symbol id="i-calendar" viewBox="0 0 24 24">
+        <rect x="3.5" y="5.2" width="17" height="15.3" rx="3" fill="none" stroke="currentColor" stroke-width="1.9"/>
+        <path d="M3.8 9.8h16.4M8.2 3.3v3.5M15.8 3.3v3.5" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/>
+        <circle cx="8.2" cy="13.6" r="1.05" fill="currentColor"/>
+        <circle cx="12" cy="13.6" r="1.05" fill="currentColor"/>
+        <circle cx="15.8" cy="13.6" r="1.05" fill="currentColor"/>
+        <circle cx="8.2" cy="17.1" r="1.05" fill="currentColor"/>
+        <circle cx="12" cy="17.1" r="1.05" fill="currentColor"/>
+      </symbol>
     </defs>
   </svg>
 
   <header class="site-header">
     <div class="topbar">
       <div class="container">
-        <p class="topbar__text">Подари дом под ёлку · Омск</p>
+        <p class="topbar__text">Новогодняя акция приюта · 24 декабря — 7 января</p>
       </div>
     </div>
     <div class="header-bar">
@@ -3892,6 +4226,12 @@
             <svg class="icon" aria-hidden="true"><use href="#i-arrow-down"/></svg>
           </a>
         </div>
+        <p class="hero__promo">
+          <span class="hero__promo-icon" aria-hidden="true">
+            <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-gift"/></svg>
+          </span>
+          <span class="hero__promo-text"><strong>С 24 декабря по 7 января</strong> — фирменный ошейник с именным адресником в подарок каждому, кто заберёт хвостика домой.</span>
+        </p>
         <p class="hero__place">
           <svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg>
           <span>Приют «Омские Хвостики» · Омск, ул. 1-я Казахстанская, 3/2</span>
@@ -4251,6 +4591,68 @@
       </div>
     </section>
 
+    <section class="apromo" id="promo" aria-labelledby="promo-title">
+      <div class="apromo__wrap">
+        <header class="apromo__head" data-reveal>
+          <p class="apromo__eyebrow">
+            <svg class="apromo__eyebrow-paw" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><use href="#i-paw"/></svg>
+            Новогодняя акция
+          </p>
+          <h2 class="apromo__title" id="promo-title">Подарок за дом <span class="apromo__title-accent">под ёлку</span></h2>
+          <svg class="apromo__squiggle" viewBox="0 0 128 12" aria-hidden="true" focusable="false">
+            <path d="M2 8c11-8 21 4 32-1s19-6 30 1 21 3 32-2 19-2 30 2" fill="none" stroke="#7CB342" stroke-width="3" stroke-linecap="round"/>
+          </svg>
+          <p class="apromo__lead"><strong>С 24 декабря по 7 января</strong> каждому, кто заберёт хвостика домой, — фирменный ошейник с именным адресником от «Омских Хвостиков».</p>
+        </header>
+
+        <ul class="apromo__cards" role="list">
+          <li class="apromo__item" data-reveal style="--d:0ms">
+            <article class="apromo__card">
+              <div class="apromo__card-top">
+                <span class="apromo__badge apromo__badge--orange" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-calendar"/></svg>
+                </span>
+                <span class="apromo__num apromo__num--orange" aria-hidden="true">01</span>
+              </div>
+              <h3 class="apromo__card-title">Сроки</h3>
+              <p class="apromo__card-text">С 24 декабря по 7 января включительно.</p>
+            </article>
+          </li>
+
+          <li class="apromo__item" data-reveal style="--d:90ms">
+            <article class="apromo__card">
+              <div class="apromo__card-top">
+                <span class="apromo__badge apromo__badge--green" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-gift"/></svg>
+                </span>
+                <span class="apromo__num apromo__num--green" aria-hidden="true">02</span>
+              </div>
+              <h3 class="apromo__card-title">Подарок</h3>
+              <p class="apromo__card-text">Фирменный ошейник с именным адресником. Для кошек — именной медальон-адресник.</p>
+            </article>
+          </li>
+
+          <li class="apromo__item" data-reveal style="--d:180ms">
+            <article class="apromo__card">
+              <div class="apromo__card-top">
+                <span class="apromo__badge apromo__badge--orange" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><use href="#i-paw"/></svg>
+                </span>
+                <span class="apromo__num apromo__num--orange" aria-hidden="true">03</span>
+              </div>
+              <h3 class="apromo__card-title">Кому</h3>
+              <p class="apromo__card-text">Каждому, кто заберёт хвостика домой в эти дни и оформит договор.</p>
+            </article>
+          </li>
+        </ul>
+
+        <p class="apromo__note" data-reveal style="--d:240ms">
+          <svg class="apromo__note-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><use href="#i-paw"/></svg>
+          <span>Подарок вручаем при передаче питомца. Подробности уточняйте у координатора приюта.</span>
+        </p>
+      </div>
+    </section>
+
     <div class="paw-steps paw-steps--after-animals" data-paw-steps aria-hidden="true">
       <div class="container paw-steps__track">
         <svg class="paw-step" viewBox="0 0 24 24" style="--i:0;--y:6px;--r:-16deg"><use href="#i-paw"/></svg>
@@ -4450,6 +4852,12 @@
               <span class="success__badge" aria-hidden="true"><svg class="icon"><use href="#i-paw"/></svg></span>
               <h2 id="success-title">Спасибо! Заявка у приюта</h2>
               <p class="paw__success-text">Мы свяжемся с вами, договоримся о встрече и всё расскажем про выбранного хвостика.</p>
+              <p class="paw__success-promo">
+                <span class="paw__success-promo-icon" aria-hidden="true">
+                  <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-gift"/></svg>
+                </span>
+                <span class="paw__success-promo-text">Подарок акции — фирменный ошейник с адресником — вручим при встрече.</span>
+              </p>
             </div>
           </div>
 
@@ -4603,6 +5011,26 @@
               <div class="afaq-panel__inner">
                 <div class="afaq-panel__body">
                   <p class="afaq-answer">Оставьте заявку в форме выше — координатор позвонит и договорится о встрече. Приют открыт Пн–Сб с 11:00 до 19:00.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="afaq-item">
+            <h3 class="afaq-item__heading">
+              <button type="button" class="afaq-trigger" id="afaq-trigger-6" aria-expanded="false" aria-controls="afaq-panel-6">
+                <span class="afaq-num" aria-hidden="true">06</span>
+                <span class="afaq-question">Что за новогодняя акция?</span>
+                <span class="afaq-icon" aria-hidden="true">
+                  <span class="afaq-icon__bar afaq-icon__bar--h"></span>
+                  <span class="afaq-icon__bar afaq-icon__bar--v"></span>
+                </span>
+              </button>
+            </h3>
+            <div class="afaq-panel" id="afaq-panel-6" role="region" aria-labelledby="afaq-trigger-6" aria-hidden="true" inert>
+              <div class="afaq-panel__inner">
+                <div class="afaq-panel__body">
+                  <p class="afaq-answer">С 24 декабря по 7 января каждому, кто заберёт хвостика домой, дарим фирменный ошейник с именным адресником от «Омских Хвостиков». Для кошек — именной медальон-адресник. Подарок вручаем при передаче питомца.</p>
                 </div>
               </div>
             </div>
