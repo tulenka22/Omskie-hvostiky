@@ -1391,7 +1391,17 @@
       gap: 4px;
       text-align: center;
     }
-    .footer__logo { height: 52px; width: auto; margin-bottom: 8px; }
+    .footer__logo-link {
+      display: inline-flex;
+      margin-bottom: 8px;
+      border-radius: 10px;
+      -webkit-tap-highlight-color: transparent;
+      transition: transform .2s cubic-bezier(.2, .7, .2, 1), opacity .2s ease;
+    }
+    .footer__logo-link:hover { transform: translateY(-1px); opacity: .9; }
+    .footer__logo-link:active { transform: translateY(0); opacity: 1; }
+    .footer__logo-link:focus-visible { outline: 3px solid var(--green-deep); outline-offset: 4px; border-radius: 10px; }
+    .footer__logo { height: 52px; width: auto; }
     .footer__copy { color: var(--ink); font-weight: 600; font-size: 14px; }
     .footer__line {
       display: inline-flex;
@@ -1402,6 +1412,72 @@
       line-height: 1.5;
     }
     .footer__line .icon { font-size: 16px; color: var(--green-deep); }
+    .footer__site { max-width: 100%; margin-top: 12px; }
+    .footer__site-link {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      max-width: 100%;
+      min-height: 48px;
+      padding: 8px 16px 8px 9px;
+      border: 1.5px solid var(--green-text);
+      border-radius: 999px;
+      background: rgba(255, 255, 255, .88);
+      color: #1F2A2E;
+      font-size: 14px;
+      line-height: 1.3;
+      text-align: left;
+      text-decoration: none;
+      -webkit-tap-highlight-color: transparent;
+      transition: background .18s ease, border-color .18s ease, box-shadow .18s ease, transform .2s cubic-bezier(.2, .7, .2, 1);
+    }
+    .footer__site-icon {
+      flex: none;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 30px;
+      height: 30px;
+      border-radius: 50%;
+      background: var(--orange-soft);
+      color: var(--orange-text);
+    }
+    .footer__site-icon .icon { font-size: 16px; color: var(--orange-text); }
+    .footer__site-text {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      justify-content: center;
+      column-gap: 6px;
+      row-gap: 1px;
+      min-width: 0;
+    }
+    .footer__site-label { white-space: nowrap; color: #1F2A2E; }
+    .footer__site-domain {
+      font-family: var(--font-head);
+      font-weight: 700;
+      font-size: 15px;
+      line-height: 1.25;
+      color: var(--green-deep);
+      text-decoration: underline;
+      text-decoration-thickness: 1.5px;
+      text-underline-offset: 3px;
+      text-decoration-color: var(--green);
+      white-space: nowrap;
+      transition: color .18s ease, text-decoration-color .18s ease;
+    }
+    .footer__site-ext { font-size: 16px; color: var(--green-deep); transition: transform .18s ease, color .18s ease; }
+    .footer__site-link:hover {
+      background: #fff;
+      border-color: var(--green-deep);
+      box-shadow: 0 8px 18px rgba(39, 74, 83, .12);
+      transform: translateY(-1px);
+    }
+    .footer__site-link:hover .footer__site-domain { color: #315600; text-decoration-color: var(--orange); }
+    .footer__site-link:hover .footer__site-ext { color: #315600; transform: translate(2px, -2px); }
+    .footer__site-link:active { background: var(--green-soft); border-color: var(--green-deep); box-shadow: none; transform: translateY(0); }
+    .footer__site-link:focus-visible { outline: 3px solid var(--green-deep); outline-offset: 3px; border-radius: 999px; }
 
     /* ===== Scroll reveal ===== */
     html.reveal-ready [data-reveal] {
@@ -1553,6 +1629,10 @@
       .footer { padding-top: 40px; padding-bottom: 96px; }
       .footer__logo { height: 46px; }
       .footer__line { font-size: 13px; }
+      .footer__site { margin-top: 10px; }
+      .footer__site-link { gap: 8px; padding: 7px 14px 7px 8px; }
+      .footer__site-icon { width: 28px; height: 28px; }
+      .footer__site-domain { font-size: 14px; }
     }
 
     @media (max-width: 380px) {
@@ -1577,6 +1657,9 @@
       .paw__name { font-size: 22px; }
       .btn--submit { font-size: 18px; padding-left: 14px; padding-right: 14px; }
       .footer__line { font-size: 12px; }
+      .footer__site-link { gap: 7px; padding: 6px 12px 6px 7px; }
+      .footer__site-icon { width: 26px; height: 26px; }
+      .footer__site-domain { font-size: 13px; }
     }
 
     @media (max-width: 350px) {
@@ -4059,6 +4142,10 @@
         <circle cx="8.2" cy="17.1" r="1.05" fill="currentColor"/>
         <circle cx="12" cy="17.1" r="1.05" fill="currentColor"/>
       </symbol>
+      <symbol id="i-external" viewBox="0 0 24 24">
+        <path d="M11 5H6.6A2.6 2.6 0 0 0 4 7.6v9.8A2.6 2.6 0 0 0 6.6 20h9.8a2.6 2.6 0 0 0 2.6-2.6V13" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M14.2 4H20v5.8M19.4 4.6 10.8 13.2" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+      </symbol>
     </defs>
   </svg>
 
@@ -5165,7 +5252,9 @@
   <footer class="footer">
     <span class="footer__scallop" aria-hidden="true"></span>
     <div class="container footer__inner">
-      <img class="footer__logo" src="assets/img/logo.png" width="393" height="124" alt="Омские Хвостики">
+      <a class="footer__logo-link" href="https://hvostik-omsk.ru/" target="_blank" rel="noopener noreferrer" aria-label="Омские Хвостики — основной сайт приюта (откроется в новой вкладке)">
+        <img class="footer__logo" src="assets/img/logo.png" width="393" height="124" alt="Омские Хвостики">
+      </a>
       <p class="footer__copy">© Омские Хвостики</p>
       <p class="footer__line">
         <svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg>
@@ -5174,6 +5263,17 @@
       <p class="footer__line">
         <svg class="icon" aria-hidden="true"><use href="#i-clock"/></svg>
         <span>Приют открыт Пн–Сб с 11:00 до 19:00</span>
+      </p>
+      <p class="footer__line footer__site">
+        <a class="footer__site-link" href="https://hvostik-omsk.ru/" target="_blank" rel="noopener noreferrer">
+          <span class="footer__site-icon" aria-hidden="true"><svg class="icon" aria-hidden="true"><use href="#i-paw"/></svg></span>
+          <span class="footer__site-text">
+            <span class="footer__site-label">Основной сайт приюта:</span>
+            <span class="footer__site-domain">hvostik-omsk.ru</span>
+          </span>
+          <svg class="icon footer__site-ext" aria-hidden="true"><use href="#i-external"/></svg>
+          <span class="sr-only"> (откроется в новой вкладке)</span>
+        </a>
       </p>
     </div>
   </footer>
